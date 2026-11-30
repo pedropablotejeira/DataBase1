@@ -917,8 +917,8 @@
       <div class="weeks-nav">
         <button class="week-btn" onclick="filterWeek('modulo-1')">01. Fundamentos</button>
         <button class="week-btn" onclick="filterWeek('modulo-2')">02. Modelado</button>
-        <button class="week-btn" onclick="filterWeek('modulo-3')">03. Cardinalidad</button>
-        <button class="week-btn" onclick="filterWeek('modulo-4')">04. Reglas</button>
+        <button class="week-btn" onclick="filterWeek('modulo-3')">03. Relaciones</button>
+        <button class="week-btn" onclick="filterWeek('modulo-4')">04. Gestor</button>
         <button class="week-btn" onclick="filterWeek('modulo-5')">05. Lenguaje DDL</button>
 		<button class="week-btn" onclick="filterWeek('modulo-6')">06. Lenguaje DML</button>
         <button class="week-btn" onclick="filterWeek('modulo-7')">07. Consultas</button>
@@ -929,94 +929,147 @@
         <!-- Módulo 1 -->
         <article class="card week-card modulo-1">
           <div class="carousel-container">
-            <img src="images/Semana01-1.jpg" alt="Conceptos de SGBD" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Arquitectura+SGBD+y+Sistemas+de+Archivos'">
-            <img src="images/semana01-2.png" alt="Arquitectura ANSI SPARC" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Arquitectura+ANSI%2FSPARC+(3+Niveles)'">
+            <img src="images/sem01-01.jpg" alt="Evidencia Semana 1 - Imagen 1" class="carousel-img active" onclick="openModal(this.src)">
+            <img src="images/sem01-02.png" alt="Evidencia Semama 1 - Imagen 2" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem01-03.png" alt="Evidencia Semana 1 - Imagen 3" class="carousel-img" onclick="openModal(this.src)">
             <button class="carousel-btn prev" onclick="moveSlide(this, -1)">❮</button>
             <button class="carousel-btn next" onclick="moveSlide(this, 1)">❯</button>
-            <div class="carousel-dots">
+			<div class="carousel-dots">
               <span class="dot active" onclick="setSlide(this, 0)"></span>
               <span class="dot" onclick="setSlide(this, 1)"></span>
+			  <span class="dot" onclick="setSlide(this, 2)"></span>
             </div>
           </div>
           <div class="card-content">
             <span class="week-badge">Módulo 01</span>
             <h2>Fundamentos y Arquitectura de Sistemas de Bases de Datos</h2>
-            <p>Introducción a los conceptos clave de bases de datos. Comparativa entre la gestión tradicional de archivos y los Sistemas de Gestión de Bases de Datos (SGBD/DBMS). Estudio de la arquitectura ANSI/SPARC de tres niveles (Externo, Conceptual e Interno) e independencia de datos.</p>
+            <p><strong>Introducción a los conceptos clave de bases de datos:</strong> Comparativa entre la gestión tradicional de archivos y los Sistemas de Gestión de Bases de Datos (SGBD/DBMS).</p> 
+			<p><strong>Dato:</strong> hecho en bruto (ej. "25").</p>
+			<p><strong>Información:</strong> grupo de datos procesados con significado (ej. "edad del cliente: 25 años").</p>
+			<p><strong>Base de datos (BD):</strong> colección organizada de datos relacionados, almacenados de forma estructurada para ser consultados y gestionados fácilmente.</p>
+			<p><strong>SGBD (Sistema Gestor de Bases de Datos):</strong> software que crea, administra y controla el acceso a la BD (MySQL, Oracle, PostgreSQL, SQL Server, MongoDB).</p>
+			<p><strong>Sistema de BD =</strong> Datos + SGBD + Aplicaciones + Usuarios.</p>
           </div>
         </article>
 
         <!-- Módulo 2 -->
         <article class="card week-card modulo-2">
           <div class="carousel-container">
-            <img src="images/semana02-1.png" alt="Diagrama Entidad Relacion" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Diagramas+Entidad-Relaci%C3%B3n+(DER)'">
-            <img src="images/semana02-2.png" alt="Atributos y Cardinalidades" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Cardinalidad+1:1,+1:N,+N:M+y+Claves'">
+            <img src="images/sem02-01.png" alt="Evidencia Semana 2 - Imagen 1" class="carousel-img active" onclick="openModal(this.src)">
+            <img src="images/sem02-02.png" alt="Evidencia Semama 2 - Imagen 2" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem02-03.jpg" alt="Evidencia Semana 2 - Imagen 3" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem02-04.jpeg" alt="Evidencia Semama 2 - Imagen 4" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem02-05.jpeg" alt="Evidencia Semana 2 - Imagen 5" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem02-06.jpeg" alt="Evidencia Semama 2 - Imagen 6" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem02-07.jpg" alt="Evidencia Semama 2 - Imagen 7" class="carousel-img" onclick="openModal(this.src)">
             <button class="carousel-btn prev" onclick="moveSlide(this, -1)">❮</button>
             <button class="carousel-btn next" onclick="moveSlide(this, 1)">❯</button>
-            <div class="carousel-dots">
+			<div class="carousel-dots">
               <span class="dot active" onclick="setSlide(this, 0)"></span>
               <span class="dot" onclick="setSlide(this, 1)"></span>
+			  <span class="dot" onclick="setSlide(this, 2)"></span>
+			  <span class="dot" onclick="setSlide(this, 3)"></span>
+			  <span class="dot" onclick="setSlide(this, 4)"></span>
+			  <span class="dot" onclick="setSlide(this, 5)"></span>
+			  <span class="dot" onclick="setSlide(this, 6)"></span>
             </div>
           </div>
           <div class="card-content">
             <span class="week-badge">Módulo 02</span>
             <h2>Modelado de Datos Conceptual (Diagrama Entidad-Relación)</h2>
-            <p>Diseño conceptual de bases de datos mediante el Modelo Entidad-Relación (DER). Definición de entidades, atributos (simples, compuestos, multivaluados), relaciones y tipos de cardinalidad (1:1, 1:N, N:M). Identificación de Claves Primarias (PK) y Claves Foráneas (FK).</p>
-          </div>
+            <p>Es la primera etapa del diseño de bases de datos. Su propósito es representar de forma clara y abstracta qué información necesita almacenar un sistema y cómo se relacionan los elementos del negocio, sin depender todavía de un motor de base de datos específico (como MySQL) ni de detalles técnicos de almacenamiento.</p>
+			<p>Diseño conceptual de bases de datos mediante el Modelo Entidad-Relación (DER). Definición de entidades, atributos (simples, compuestos, multivaluados), relaciones y tipos de cardinalidad (1:1, 1:N, N:M). Identificación de Claves Primarias (PK) y Claves Foráneas (FK).</p>
+			<p><strong>Componentes Principales del Modelo Entidad-Relación</strong></p>
+			<p><strong>• Entidad:</strong> Objeto, persona, lugar, evento o concepto del mundo real sobre el cual se guarda información (por ejemplo: Paciente, Médico, Cita, Factura). Se representa gráficamente como un rectángulo.</p>
+			<p><strong>• Atributo: </strong>Propiedad o característica que describe a una entidad (por ejemplo, en Paciente: nombre, cédula, fecha de nacimiento, teléfono). Se representa con óvalos o dentro de la ficha de la entidad.</p>
+			<p><strong>&emsp;&emsp;* Identificador único (PK conceptual): </strong>Atributo o combinación de atributos que distingue un registro de otro (por ejemplo, id_paciente o cedula).</p>
+			<p><strong>• Relación:</strong> Asociación lógica o vínculo entre dos o más entidades que expresa una regla del negocio (por ejemplo: un Médico atiende una Cita; un Paciente agenda una Cita). Se representa con un rombo o línea conectando entidades.</p>
+			</div>
         </article>
 
         <!-- Módulo 3 -->
         <article class="card week-card modulo-3">
           <div class="carousel-container">
-            <img src="images/semana03-1.png" alt="Modelo Relacional" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Transformaci%C3%B3n+DER+a+Tablas+Relacionales'">
-            <img src="images/semana03-2.jpg" alt="Normalizacion" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Reglas+de+Normalizaci%C3%B3n+(1FN,+2FN,+3FN)'">
+            <img src="images/sem03-01.jpg" alt="Evidencia Semana 3 - Imagen 1" class="carousel-img active" onclick="openModal(this.src)">
+            <img src="images/sem03-02.jpg" alt="Evidencia Semama 3 - Imagen 2" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem03-03.jpg" alt="Evidencia Semana 3 - Imagen 3" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem03-04.jpg" alt="Evidencia Semama 3 - Imagen 4" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem03-05.jpg" alt="Evidencia Semana 3 - Imagen 5" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem03-06.jpg" alt="Evidencia Semama 3 - Imagen 6" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem03-07.jpg" alt="Evidencia Semana 3 - Imagen 7" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem03-08.png" alt="Evidencia Semama 3 - Imagen 8" class="carousel-img" onclick="openModal(this.src)">
             <button class="carousel-btn prev" onclick="moveSlide(this, -1)">❮</button>
             <button class="carousel-btn next" onclick="moveSlide(this, 1)">❯</button>
             <div class="carousel-dots">
               <span class="dot active" onclick="setSlide(this, 0)"></span>
               <span class="dot" onclick="setSlide(this, 1)"></span>
-            </div>
+			  <span class="dot" onclick="setSlide(this, 2)"></span>
+			  <span class="dot" onclick="setSlide(this, 3)"></span>
+			  <span class="dot" onclick="setSlide(this, 4)"></span>
+			  <span class="dot" onclick="setSlide(this, 5)"></span>
+			  <span class="dot" onclick="setSlide(this, 6)"></span>
+			  <span class="dot" onclick="setSlide(this, 7)"></span>
+           </div>
           </div>
           <div class="card-content">
             <span class="week-badge">Módulo 03</span>
-            <h2>El Modelo Relacional y Reglas de Normalización</h2>
-            <p>Mapeo del modelo conceptual a esquemas relacionales. Estudio de las reglas de integridad de dominio, de entidad y referencial. Aplicación técnica del proceso de Normalización (Primera, Segunda y Tercera Forma Normal - 1FN, 2FN, 3FN) para eliminar redundancias y anomalías.</p>
+            <h2>El Modelo Relacional</h2>
+            <p>El modelo relacional organiza los datos en tablas formadas por filas y columnas. Cada fila se identifica con una clave primaria (PK) y las tablas se conectan mediante claves foráneas (FK), con relaciones 1:1, 1:N o N:M. Para mantener los datos correctos se aplican reglas de integridad: la PK no se repite ni es nula, y la FK debe apuntar a una PK existente.</p>
+			<p>Las reglas de normalización ordenan las tablas para reducir la redundancia y evitar errores al insertar, actualizar o eliminar datos. Sus reglas principales son:</p>
+			<p>* 1FN: un solo valor por celda.</p>
+			<p>* 2FN: cada dato depende de toda la clave.</p>
+			<p>* 3FN: los datos no clave no dependen entre sí.</p>
           </div>
         </article>
 
         <!-- Módulo 4 -->
         <article class="card week-card modulo-4">
-          <div class="carousel-container">
-            <img src="images/semana04-1.png" alt="SQL DDL Create Table" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Lenguaje+SQL+-+Scripts+DDL+(CREATE,+ALTER)'">
-            <img src="images/semana04-2.png" alt="Tipos de datos y Constraints" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Restricciones+PRIMARY+KEY,+FOREIGN+KEY,+CHECK'">
-            <button class="carousel-btn prev" onclick="moveSlide(this, -1)">❮</button>
-            <button class="carousel-btn next" onclick="moveSlide(this, 1)">❯</button>
-            <div class="carousel-dots">
-              <span class="dot active" onclick="setSlide(this, 0)"></span>
-              <span class="dot" onclick="setSlide(this, 1)"></span>
-            </div>
-          </div>
-          <div class="card-content">
-            <span class="week-badge">Módulo 04</span>
-            <h2>Lenguaje SQL: Lenguaje de Definición de Datos (DDL)</h2>
-            <p>Creación e implementación práctica de la estructura de la base de datos en un SGBD (MySQL / PostgreSQL / SQL Server). Uso de sentencias DDL: `CREATE DATABASE`, `CREATE TABLE`, `ALTER TABLE` y `DROP TABLE`. Definición de tipos de datos y restricciones (`NOT NULL`, `UNIQUE`, `CHECK`, `FOREIGN KEY`).</p>
-          </div>
-        </article>
+  <div class="carousel-container">
+    <video
+      src="images/sem04-01.mp4"
+      class="carousel-img active"
+      controls
+      playsinline
+      preload="metadata"
+      onclick="openModal(this.src, 'video')">
+      Tu navegador no soporta la reproducción de video MP4.
+    </video>
+     <div class="carousel-dots">
+      <span class="dot active" onclick="setSlide(this, 0)"></span>
+      
+    </div>
+  </div>
+  <div class="card-content">
+    <span class="week-badge">Módulo 04</span>
+    <h2>Gestor de Base de Datos MySQL y XAMPP</h2>
+    <p>MySQL es un sistema gestor de bases de datos relacional (SGBD) de código abierto. Guarda los datos en tablas y se maneja con el lenguaje SQL (CREATE, INSERT, SELECT, UPDATE, DELETE). Es muy usado en aplicaciones web por ser rápido, gratuito y compatible con muchos lenguajes (PHP, Python, Java). Actualmente XAMPP incluye MariaDB, un derivado totalmente compatible con MySQL, por lo que los comandos son los mismos.</p>
+	<p>XAMPP es un paquete gratuito que instala en tu computadora un servidor local para desarrollar y probar sin necesidad de internet. Sus siglas indican lo que incluye:</p>
+	<p>X: multiplataforma (Windows, Linux, macOS).</p>
+	<p>A: Apache (servidor web).</p>
+	<p>M: MySQL/MariaDB (base de datos).</p>
+	<p>M: MySQL/MariaDB (base de datos).</p>
+	<p>P: PHP.</p>
+	<p>P: Perl.</p>
+  </div>
+</article>
 
         <!-- Módulo 5 -->
         <article class="card week-card modulo-5">
           <div class="carousel-container">
-            <img src="images/semana05-1.png" alt="SQL DML Consultas" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Lenguaje+SQL+-+Consultas+DML+(SELECT,+JOIN)'">
-            <img src="images/semana05-2.png" alt="Agrupamiento y Filtros" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Filtros+WHERE,+GROUP+BY,+HAVING'">
+            <img src="images/sem05-01.png" alt="Evidencia Semana 5 - Imagen 1" class="carousel-img active" onclick="openModal(this.src)">
+            <img src="images/sem05-02.jpeg" alt="Evidencia Semama 5 - Imagen 2" class="carousel-img" onclick="openModal(this.src)">
+			<img src="images/sem05-03.png" alt="Evidencia Semana 5 - Imagen 3" class="carousel-img" onclick="openModal(this.src)">
             <button class="carousel-btn prev" onclick="moveSlide(this, -1)">❮</button>
             <button class="carousel-btn next" onclick="moveSlide(this, 1)">❯</button>
             <div class="carousel-dots">
               <span class="dot active" onclick="setSlide(this, 0)"></span>
               <span class="dot" onclick="setSlide(this, 1)"></span>
+			  <span class="dot" onclick="setSlide(this, 2)"></span>
             </div>
           </div>
           <div class="card-content">
             <span class="week-badge">Módulo 05</span>
-            <h2>Lenguaje SQL: Manipulación de Datos y Consultas (DML)</h2>
+            <h2>Lenguaje SQL: Lenguaje de Definición de Datos (DDL)</h2>
             <p>Poblado y gestión de datos con sentencias `INSERT`, `UPDATE` y `DELETE`. Dominio de consultas de datos complejas mediante `SELECT`, filtrado con `WHERE`, ordenamiento con `ORDER BY`, funciones de agregación (`COUNT`, `SUM`, `AVG`), cláusulas `GROUP BY` / `HAVING` y uniones entre tablas (`INNER JOIN`, `LEFT JOIN`).</p>
           </div>
         </article>
@@ -1024,8 +1077,8 @@
         <!-- Módulo 6 -->
         <article class="card week-card modulo-6">
           <div class="carousel-container">
-            <img src="images/semana06-1.png" alt="Proyecto Final Base de Datos" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Proyecto+Final+-+Caso+de+Estudio+Real'">
-            <img src="images/semana06-2.png" alt="Respaldo y Script SQL" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Exportaci%C3%B3n+de+Script+.SQL+y+Conclusiones'">
+            <img src="images/sem06-1.png" alt="Proyecto Final Base de Datos" class="carousel-img active" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/00f2fe?text=Proyecto+Final+-+Caso+de+Estudio+Real'">
+            <img src="images/sem06-2.png" alt="Respaldo y Script SQL" class="carousel-img" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/600x350/050914/4facfe?text=Exportaci%C3%B3n+de+Script+.SQL+y+Conclusiones'">
             <button class="carousel-btn prev" onclick="moveSlide(this, -1)">❮</button>
             <button class="carousel-btn next" onclick="moveSlide(this, 1)">❯</button>
             <div class="carousel-dots">
@@ -1035,7 +1088,7 @@
           </div>
           <div class="card-content">
             <span class="week-badge">Módulo 06</span>
-            <h2>Proyecto Integrador e Implementación Final</h2>
+            <h2>Lenguaje SQL: Manipulación de Datos y Consultas (DML)</h2>
             <p>Desarrollo completo de un caso de negocio real. Desde el análisis de requerimientos, levantamiento del DER, normalización de tablas, ejecución del script DDL/DML, hasta la generación de respaldos (`.sql`) e informes de rendimiento.</p>
             <h3>Conclusión de la Asignatura:</h3>
             <p>El dominio de las Bases de Datos Relacionales constituye el pilar fundamental para el desarrollo de sistemas de información robustos, garantizando la integridad, seguridad y disponibilidad eficiente de los datos empresariales.</p>
